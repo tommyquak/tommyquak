@@ -33,9 +33,13 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 <td nowrap><img src="https://cdn.simpleicons.org/spdx/4493f8" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/spdx">SPDX</a></b><br><sub>Java model and tools-java</sub></td>
 <td><b>3 merged PRs</b> tightening SPDX validation: <b>absolute</b> document namespaces, document SPDX IDs in <b>JSON, YAML and XML</b>, and <code>.ttl</code> support.</td>
 </tr>
+<tr>
+<td nowrap><img src="assets/icons/shield-check.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/projectdiscovery/nuclei-templates">Nuclei</a></b><br><sub>Detection templates</sub></td>
+<td>Wrote a template that detects <b>CVE-2025-21621</b>, a reflected XSS in GeoServer's WMS GetFeatureInfo. <b>Merged into the official template library.</b></td>
+</tr>
 </table>
 
-Also contributing to <b>ZAP</b>, <b>Apache HugeGraph</b>, <b>pwntools</b> and <b>Nuclei</b> · <a href="https://github.com/search?q=author%3Atommyquak+is%3Apr+is%3Apublic+-user%3Atommyquak&type=pullrequests">All pull requests →</a>
+Also contributing to <b>ZAP</b>, <b>Apache HugeGraph</b> and <b>pwntools</b> · <a href="https://github.com/search?q=author%3Atommyquak+is%3Apr+is%3Apublic+-user%3Atommyquak&type=pullrequests">All pull requests →</a>
 
 ### <img src="assets/icons/rocket.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Also building
 
