@@ -27,7 +27,7 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 <tr><th align="left">Project</th><th align="left">Highlight</th></tr>
 <tr>
 <td nowrap><img src="https://cdn.simpleicons.org/jenkins/4493f8" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/jenkinsci/oic-auth-plugin">Jenkins</a></b><br><sub>OpenID Connect plugin</sub></td>
-<td>Restored the <code>AvatarProperty</code> descriptor that went missing after OIDC login. <b>Shipped in release 4.737.</b></td>
+<td><b>2 merged PRs</b>: restored the <code>AvatarProperty</code> descriptor that went missing after OIDC login (<b>shipped in release 4.737</b>), and fixed the Google and GitLab JCasC examples that configuration-as-code rejected.</td>
 </tr>
 <tr>
 <td nowrap><img src="https://cdn.simpleicons.org/spdx/4493f8" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/spdx">SPDX</a></b><br><sub>Java model, tools-java and Maven plugin</sub></td>
@@ -35,7 +35,7 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 </tr>
 <tr>
 <td nowrap><img src="assets/icons/shield-check.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/projectdiscovery/nuclei-templates">Nuclei</a></b><br><sub>Detection templates</sub></td>
-<td>Wrote a template that detects <b>CVE-2025-21621</b>, a reflected XSS in GeoServer's WMS GetFeatureInfo. <b>Merged into the official template library.</b></td>
+<td><b>2 detection templates</b>: <b>CVE-2025-21621</b>, a reflected XSS in GeoServer's WMS GetFeatureInfo, and <b>CVE-2026-3872</b>, a Keycloak redirect URI validation bypass. <b>Both merged into the official template library.</b></td>
 </tr>
 </table>
 
@@ -43,7 +43,7 @@ Also contributing to <b>ZAP</b>, <b>Apache HugeGraph</b> and <b>pwntools</b> · 
 
 ### <img src="assets/icons/rocket.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Also building
 
-- **[Dry Season Waltz](https://github.com/tommyquak/GarugonsSpaceApps)**, NASA Space Apps 2026. A web map of Borneo's peatlands through **NISAR's first dry season**, with fire detections on top. [Open the map](https://tommyquak.github.io/GarugonsSpaceApps/)
+- **[Dry Season Waltz](https://github.com/tommyquak/GarugonsSpaceApps)**, NASA Space Apps 2026 **Global Nominee**. A web map of Borneo's peatlands through **NISAR's first dry season**, with fire detections on top. [Open the map](https://tommyquak.github.io/GarugonsSpaceApps/)
 - **[KakiMETch](https://github.com/kakimetch/KakiMETch)**, a medical escort scheduling platform.
 
 ### <img src="assets/icons/trophy.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Achievements
@@ -51,6 +51,7 @@ Also contributing to <b>ZAP</b>, <b>Apache HugeGraph</b> and <b>pwntools</b> · 
 <table>
 <tr><th align="left">Event</th><th align="left">Result</th></tr>
 <tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://www.pdma.org/page/student-innovation-challenge">PDMA Global Student Innovation Challenge 2026</a></td><td><b>2nd of 44 teams</b> at the global finals in Atlanta, USA (PeatGuard)</td></tr>
+<tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://www.spaceappschallenge.org/">NASA International Space Apps Challenge 2026</a></td><td><b>Global Nominee</b> (<a href="https://github.com/tommyquak/GarugonsSpaceApps">Dry Season Waltz</a>)</td></tr>
 <tr><td><img src="assets/icons/star.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://sustainability.stanford.edu/global-sustainability-challenge">Stanford EcoGlobal accelerator (2026 Cohort)</a></td><td><b>Inducted</b>, pitched to investors at Stanford University (PeatGuard)</td></tr>
 <tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://cde.nus.edu.sg/event-detail/singapore-defense-tech-hackathon/">Singapore Defence Tech Hackathon 2026</a></td><td><b>2nd place</b>, LOTR track. Led a five-person team on a counter-drone C2 simulation (<a href="https://github.com/tommyquak/garudians-sdth-showcase">Public Showcase</a>)</td></tr>
 <tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://luma.com/9jwh2595">Hult Prize Singapore Finals 2026</a></td><td><b>1st Runner-Up</b> (PeatGuard)</td></tr>
