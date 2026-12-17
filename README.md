@@ -44,7 +44,7 @@ Also contributing to <b>ZAP</b>, <b>Apache HugeGraph</b> and <b>pwntools</b> · 
 ### <img src="assets/icons/rocket.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Also building
 
 - **[Dry Season Waltz](https://github.com/tommyquak/GarugonsSpaceApps)**, NASA Space Apps 2026 **Global Nominee**. A web map of Borneo's peatlands through **NISAR's first dry season**, with fire detections on top. [Open the map](https://tommyquak.github.io/GarugonsSpaceApps/)
-- **[KakiMETch](https://github.com/kakimetch/KakiMETch)**, a medical escort scheduling platform.
+- **[KakiMETch](https://github.com/kakimetch/KakiMETch)**, a medical escort scheduling platform. **Selected for incubation** by GoodHub SEA at [The Good Hack 2026](https://luma.com/luvjt3nf), part of the Build for Good community by Open Government Products.
 
 ### <img src="assets/icons/trophy.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Achievements
 
@@ -57,8 +57,6 @@ Also contributing to <b>ZAP</b>, <b>Apache HugeGraph</b> and <b>pwntools</b> · 
 <tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://luma.com/9jwh2595">Hult Prize Singapore Finals 2026</a></td><td><b>1st Runner-Up</b> (PeatGuard)</td></tr>
 <tr><td><img src="assets/icons/shield-check.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://www.csa.gov.sg/news-events/events/singapore-cyber-conquest-2026/">Singapore Cyber Conquest 2026</a></td><td><b>Top 8</b> in the national finals, <b>3rd</b> in online qualifiers</td></tr>
 <tr><td><img src="assets/icons/shield-check.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://cellebrite.com/">Cellebrite CTF 2026</a></td><td><b>4th</b> of the top 5 individuals worldwide, Investigators track</td></tr>
-<tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://tigerlaunch.com/">TigerLaunch Singapore 2026</a></td><td><b>Regional Finalist</b> (Garudians)</td></tr>
-<tr><td><img src="assets/icons/star.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://luma.com/luvjt3nf">The Good Hack 2026</a></td><td>KakiMETch <b>selected for incubation</b> by GoodHub SEA, part of the Build for Good community by Open Government Products</td></tr>
 </table>
 
 ### <img src="assets/icons/tools.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Tech Stack
