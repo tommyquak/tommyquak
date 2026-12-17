@@ -15,7 +15,7 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 <td>
 <p><b>Satellite radar</b> tools for village-led peatland restoration.</p>
 <p>Behind it is an <b>InSAR pipeline on an HPC cluster</b> that has processed <b>93 ALOS-2 scenes</b> into <b>1,650 interferograms</b>, plus an operator web console.</p>
-<p>🏆 <b>4 awards in 2026</b>, including <b>2nd of 44 teams</b> at the PDMA global finals (see Achievements)</p>
+<p>🏆 <b>3 awards in 2026</b>, including <b>2nd of 44 teams</b> at the PDMA global finals (see Achievements)</p>
 <p><a href="https://peatguard.com">peatguard.com</a> · <a href="https://github.com/tommyquak/peatguard">Public Showcase</a></p>
 </td>
 </tr>
@@ -55,7 +55,6 @@ Also contributing to <b>ZAP</b>, <b>Apache HugeGraph</b> and <b>pwntools</b> · 
 <tr><td><img src="assets/icons/star.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://sustainability.stanford.edu/global-sustainability-challenge">Stanford EcoGlobal accelerator (2026 Cohort)</a></td><td><b>Inducted</b>, pitched to investors at Stanford University (PeatGuard)</td></tr>
 <tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://cde.nus.edu.sg/event-detail/singapore-defense-tech-hackathon/">Singapore Defence Tech Hackathon 2026</a></td><td><b>2nd place</b>, LOTR track. Led a five-person team on a counter-drone C2 simulation (<a href="https://github.com/tommyquak/garudians-sdth-showcase">Public Showcase</a>)</td></tr>
 <tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://luma.com/9jwh2595">Hult Prize Singapore Finals 2026</a></td><td><b>1st Runner-Up</b> (PeatGuard)</td></tr>
-<tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://events.xmu.edu.my/seacicsic26/">SEA-CICSIC 2026</a></td><td><b>Top 5</b>, one of only 2 undergraduate teams in the top 5 (PeatGuard)</td></tr>
 <tr><td><img src="assets/icons/shield-check.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://www.csa.gov.sg/news-events/events/singapore-cyber-conquest-2026/">Singapore Cyber Conquest 2026</a></td><td><b>Top 8</b> in the national finals, <b>3rd</b> in online qualifiers</td></tr>
 <tr><td><img src="assets/icons/shield-check.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://cellebrite.com/">Cellebrite CTF 2026</a></td><td><b>4th</b> of the top 5 individuals worldwide, Investigators track</td></tr>
 <tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://tigerlaunch.com/">TigerLaunch Singapore 2026</a></td><td><b>Regional Finalist</b> (Garudians)</td></tr>
