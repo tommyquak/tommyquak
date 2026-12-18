@@ -37,9 +37,13 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 <td nowrap><img src="assets/icons/shield-check.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/projectdiscovery/nuclei-templates">Nuclei</a></b><br><sub>Detection templates</sub></td>
 <td><b>2 detection templates</b>: <b>CVE-2025-21621</b>, a reflected XSS in GeoServer's WMS GetFeatureInfo, and <b>CVE-2026-3872</b>, a Keycloak redirect URI validation bypass. <b>Both merged into the official template library.</b></td>
 </tr>
+<tr>
+<td nowrap><img src="https://cdn.simpleicons.org/owasp/4493f8" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/zaproxy/zap-extensions">ZAP</a></b><br><sub>Zed Attack Proxy scan rules</sub></td>
+<td><b>1 merged PR</b>: fixed false positives in the <code>Server</code> header scan rule, which reported names like <code>AmazonS3</code> as version leaks. Next up: a <b>Java deserialization</b> active scan rule (ID 40050), in review.</td>
+</tr>
 </table>
 
-Also contributing to <b>ZAP</b>, <b>Apache HugeGraph</b> and <b>pwntools</b> · <a href="https://github.com/search?q=author%3Atommyquak+is%3Apr+is%3Apublic+-user%3Atommyquak&type=pullrequests">All pull requests →</a>
+Also contributing to <b>Apache HugeGraph</b> and <b>pwntools</b> · <a href="https://github.com/search?q=author%3Atommyquak+is%3Apr+is%3Apublic+-user%3Atommyquak&type=pullrequests">All pull requests →</a>
 
 ### <img src="assets/icons/rocket.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Also building
 
