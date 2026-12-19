@@ -8,7 +8,7 @@
 
 <a href="https://peatguard.com"><img src="assets/cards/peatguard.svg" width="100%" alt="PeatGuard: satellite radar tools for village-led peatland restoration, built on an InSAR pipeline that runs on an HPC cluster. 93 ALOS-2 scenes, 1,650 interferograms, 3 awards in 2026." /></a>
 
-<a href="https://peatguard.com">peatguard.com</a> · <a href="https://github.com/tommyquak/peatguard">Public Showcase</a>
+<a href="https://peatguard.com"><img src="assets/cards/link-peatguard.svg" height="36" alt="peatguard.com" /></a> <a href="https://github.com/tommyquak/peatguard"><img src="assets/cards/link-peatguard-showcase.svg" height="36" alt="PeatGuard public showcase" /></a>
 
 <br>
 
@@ -27,7 +27,7 @@
 <a href="https://github.com/tommyquak/GarugonsSpaceApps"><img src="assets/cards/build-dsw.svg" width="49%" alt="Dry Season Waltz, NASA Space Apps 2026 Global Nominee: a web map of Borneo's peatlands through NISAR's first dry season." /></a>
 <a href="https://github.com/kakimetch/KakiMETch"><img src="assets/cards/build-kakimetch.svg" width="49%" alt="KakiMETch: medical escort scheduling, selected for incubation by GoodHub SEA at The Good Hack 2026." /></a>
 
-<a href="https://tommyquak.github.io/GarugonsSpaceApps/">Open the Dry Season Waltz map</a> · <a href="https://luma.com/luvjt3nf">The Good Hack 2026</a>
+<a href="https://tommyquak.github.io/GarugonsSpaceApps/"><img src="assets/cards/link-dsw-map.svg" height="36" alt="Open the Dry Season Waltz map" /></a> <a href="https://luma.com/luvjt3nf"><img src="assets/cards/link-goodhack.svg" height="36" alt="The Good Hack 2026" /></a>
 
 <br>
 
@@ -41,7 +41,7 @@
 <a href="https://www.csa.gov.sg/news-events/events/singapore-cyber-conquest-2026/"><img src="assets/cards/win-cyberconquest.svg" width="49%" alt="Singapore Cyber Conquest 2026: Top 8 in the national finals, 3rd in the online qualifiers." /></a>
 <a href="https://cellebrite.com/"><img src="assets/cards/win-cellebrite.svg" width="49%" alt="Cellebrite CTF 2026: 4th of the top 5 individuals worldwide, Investigators track." /></a>
 
-<a href="https://github.com/tommyquak/garudians-sdth-showcase">Defence Tech Hackathon: Public Showcase</a>
+<a href="https://github.com/tommyquak/garudians-sdth-showcase"><img src="assets/cards/link-sdth-showcase.svg" height="36" alt="Defence Tech Hackathon public showcase" /></a>
 
 <br>
 
