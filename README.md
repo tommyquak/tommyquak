@@ -8,69 +8,48 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 
 [LinkedIn](https://www.linkedin.com/in/tommyquak)
 
-### <img src="assets/icons/graph.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; 2026 on GitHub
+<img src="assets/cards/h-peatguard.svg" width="100%" alt="PeatGuard" />
 
-<img src="assets/stats.svg" width="100%" alt="2,433 contributions in 2026 on 89 active days. Longest streak: 12 days. Best month: September, with 912. Best day: Saturday. 51 stars across 9 public repos. Top language: Python." />
+<a href="https://peatguard.com"><img src="assets/cards/peatguard.svg" width="100%" alt="PeatGuard: satellite radar tools for village-led peatland restoration, built on an InSAR pipeline that runs on an HPC cluster. 93 ALOS-2 scenes, 1,650 interferograms, 3 awards in 2026." /></a>
 
-### <img src="assets/icons/globe.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; PeatGuard
+<a href="https://peatguard.com">peatguard.com</a> · <a href="https://github.com/tommyquak/peatguard">Public Showcase</a>
 
-<table>
-<tr>
-<td>
-<p><b>Satellite radar</b> tools for village-led peatland restoration.</p>
-<p>Behind it is an <b>InSAR pipeline on an HPC cluster</b> that has processed <b>93 ALOS-2 scenes</b> into <b>1,650 interferograms</b>, plus an operator web console.</p>
-<p>🏆 <b>3 awards in 2026</b>, including <b>2nd of 44 teams</b> at the PDMA global finals (see Achievements)</p>
-<p><a href="https://peatguard.com">peatguard.com</a> · <a href="https://github.com/tommyquak/peatguard">Public Showcase</a></p>
-</td>
-</tr>
-</table>
+<br>
 
-### <img src="assets/icons/git-merge.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; OSS
+<img src="assets/cards/h-oss.svg" width="100%" alt="Open source" />
 
-<table>
-<tr><th align="left">Project</th><th align="left">Highlight</th></tr>
-<tr>
-<td nowrap><img src="https://cdn.simpleicons.org/jenkins/4493f8" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/jenkinsci/oic-auth-plugin">Jenkins</a></b><br><sub>OpenID Connect plugin</sub></td>
-<td><b>2 merged PRs</b>: restored the <code>AvatarProperty</code> descriptor that went missing after OIDC login (<b>shipped in release 4.737</b>), and fixed the Google and GitLab JCasC examples that configuration-as-code rejected.</td>
-</tr>
-<tr>
-<td nowrap><img src="https://cdn.simpleicons.org/spdx/4493f8" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/spdx">SPDX</a></b><br><sub>Java model, tools-java and Maven plugin</sub></td>
-<td><b>4 merged PRs</b> tightening SPDX validation: <b>absolute</b> document namespaces, document SPDX IDs in <b>JSON, YAML and XML</b>, <code>.ttl</code> support, and <b>valid SPDX 3</b> creation info from the Maven plugin.</td>
-</tr>
-<tr>
-<td nowrap><img src="assets/icons/shield-check.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/projectdiscovery/nuclei-templates">Nuclei</a></b><br><sub>Detection templates</sub></td>
-<td><b>2 detection templates</b>: <b>CVE-2025-21621</b>, a reflected XSS in GeoServer's WMS GetFeatureInfo, and <b>CVE-2026-3872</b>, a Keycloak redirect URI validation bypass. <b>Both merged into the official template library.</b></td>
-</tr>
-<tr>
-<td nowrap><img src="https://cdn.simpleicons.org/zap/4493f8" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/zaproxy/zap-extensions">ZAP</a></b><br><sub>Zed Attack Proxy scan rules</sub></td>
-<td><b>1 merged PR</b>: fixed false positives in the <code>Server</code> header scan rule, which reported names like <code>AmazonS3</code> as version leaks. Next up: a <b>Java deserialization</b> active scan rule (ID 40050), in review.</td>
-</tr>
-</table>
+<a href="https://github.com/jenkinsci/oic-auth-plugin"><img src="assets/cards/oss-jenkins.svg" width="49%" alt="Jenkins OpenID Connect plugin: 2 merged PRs. Restored a missing descriptor (shipped in release 4.737) and fixed the JCasC examples." /></a>
+<a href="https://github.com/spdx"><img src="assets/cards/oss-spdx.svg" width="49%" alt="SPDX Java tools and Maven plugin: 4 merged PRs. Stricter SBOM validation across the model, tools-java and the Maven plugin." /></a>
+<a href="https://github.com/projectdiscovery/nuclei-templates"><img src="assets/cards/oss-nuclei.svg" width="49%" alt="Nuclei detection templates: 2 templates, CVE-2025-21621 (GeoServer XSS) and CVE-2026-3872 (Keycloak), both merged." /></a>
+<a href="https://github.com/zaproxy/zap-extensions"><img src="assets/cards/oss-zap.svg" width="49%" alt="ZAP scan rules: 1 merged PR. Fewer Server header false positives. Next up: a Java deserialization rule." /></a>
 
 Also contributing to <b>Apache HugeGraph</b> and <b>pwntools</b> · <a href="https://github.com/search?q=author%3Atommyquak+is%3Apr+is%3Apublic+-user%3Atommyquak&type=pullrequests">All pull requests →</a>
 
-### <img src="assets/icons/rocket.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Also building
+<br>
 
-- **[Dry Season Waltz](https://github.com/tommyquak/GarugonsSpaceApps)**, NASA Space Apps 2026 **Global Nominee**. A web map of Borneo's peatlands through **NISAR's first dry season**, with fire detections on top. [Open the map](https://tommyquak.github.io/GarugonsSpaceApps/)
-- **[KakiMETch](https://github.com/kakimetch/KakiMETch)**, a medical escort scheduling platform. **Selected for incubation** by GoodHub SEA at [The Good Hack 2026](https://luma.com/luvjt3nf), part of the Build for Good community by Open Government Products.
+<img src="assets/cards/h-building.svg" width="100%" alt="Also building" />
 
-### <img src="assets/icons/trophy.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Achievements
+<a href="https://github.com/tommyquak/GarugonsSpaceApps"><img src="assets/cards/build-dsw.svg" width="49%" alt="Dry Season Waltz, NASA Space Apps 2026 Global Nominee: a web map of Borneo's peatlands through NISAR's first dry season." /></a>
+<a href="https://github.com/kakimetch/KakiMETch"><img src="assets/cards/build-kakimetch.svg" width="49%" alt="KakiMETch: medical escort scheduling, selected for incubation by GoodHub SEA at The Good Hack 2026." /></a>
 
-<table>
-<tr><th align="left">Event</th><th align="left">Result</th></tr>
-<tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://www.pdma.org/page/student-innovation-challenge">PDMA Global Student Innovation Challenge 2026</a></td><td><b>2nd of 44 teams</b> at the global finals in Atlanta, USA (PeatGuard)</td></tr>
-<tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://www.spaceappschallenge.org/">NASA International Space Apps Challenge 2026</a></td><td><b>Global Nominee</b> (<a href="https://github.com/tommyquak/GarugonsSpaceApps">Dry Season Waltz</a>)</td></tr>
-<tr><td><img src="assets/icons/star.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://sustainability.stanford.edu/global-sustainability-challenge">Stanford EcoGlobal accelerator (2026 Cohort)</a></td><td><b>Inducted</b>, pitched to investors at Stanford University (PeatGuard)</td></tr>
-<tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://cde.nus.edu.sg/event-detail/singapore-defense-tech-hackathon/">Singapore Defence Tech Hackathon 2026</a></td><td><b>2nd place</b>, LOTR track. Led a five-person team on a counter-drone C2 simulation (<a href="https://github.com/tommyquak/garudians-sdth-showcase">Public Showcase</a>)</td></tr>
-<tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://luma.com/9jwh2595">Hult Prize Singapore Finals 2026</a></td><td><b>1st Runner-Up</b> (PeatGuard)</td></tr>
-<tr><td><img src="assets/icons/shield-check.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://www.csa.gov.sg/news-events/events/singapore-cyber-conquest-2026/">Singapore Cyber Conquest 2026</a></td><td><b>Top 8</b> in the national finals, <b>3rd</b> in online qualifiers</td></tr>
-<tr><td><img src="assets/icons/shield-check.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://cellebrite.com/">Cellebrite CTF 2026</a></td><td><b>4th</b> of the top 5 individuals worldwide, Investigators track</td></tr>
-</table>
+<a href="https://tommyquak.github.io/GarugonsSpaceApps/">Open the Dry Season Waltz map</a> · <a href="https://luma.com/luvjt3nf">The Good Hack 2026</a>
 
-### <img src="assets/icons/tools.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Tech Stack
+<br>
 
-<table>
-<tr><th nowrap align="left">Languages</th><td><img src="https://cdn.simpleicons.org/python/4493f8" width="18" height="18" align="absmiddle" alt="" />&nbsp;Python &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/openjdk/4493f8" width="18" height="18" align="absmiddle" alt="" />&nbsp;Java &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/gnubash/4493f8" width="18" height="18" align="absmiddle" alt="" />&nbsp;Bash &nbsp;&nbsp; <img src="assets/icons/terminal.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp;PowerShell</td></tr>
-<tr><th nowrap align="left">Platforms</th><td><img src="https://cdn.simpleicons.org/linux/4493f8" width="18" height="18" align="absmiddle" alt="" />&nbsp;Linux &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/docker/4493f8" width="18" height="18" align="absmiddle" alt="" />&nbsp;Docker</td></tr>
-<tr><th nowrap align="left">Radar</th><td><img src="assets/icons/broadcast.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp;ISCE2 &nbsp;&nbsp; <img src="assets/icons/graph.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp;MintPy</td></tr>
-</table>
+<img src="assets/cards/h-achievements.svg" width="100%" alt="Achievements" />
+
+<a href="https://www.pdma.org/page/student-innovation-challenge"><img src="assets/cards/win-pdma.svg" width="100%" alt="PDMA Global Student Innovation Challenge 2026: 2nd of 44 teams at the global finals in Atlanta, USA (PeatGuard)." /></a>
+<a href="https://www.spaceappschallenge.org/"><img src="assets/cards/win-spaceapps.svg" width="49%" alt="NASA International Space Apps Challenge 2026: Global Nominee (Dry Season Waltz)." /></a>
+<a href="https://sustainability.stanford.edu/global-sustainability-challenge"><img src="assets/cards/win-stanford.svg" width="49%" alt="Stanford EcoGlobal accelerator, 2026 cohort: inducted, pitched to investors at Stanford University (PeatGuard)." /></a>
+<a href="https://cde.nus.edu.sg/event-detail/singapore-defense-tech-hackathon/"><img src="assets/cards/win-sdth.svg" width="49%" alt="Singapore Defence Tech Hackathon 2026: 2nd place, LOTR track. Led a five-person team on a counter-drone C2 simulation." /></a>
+<a href="https://luma.com/9jwh2595"><img src="assets/cards/win-hult.svg" width="49%" alt="Hult Prize Singapore Finals 2026: 1st Runner-Up (PeatGuard)." /></a>
+<a href="https://www.csa.gov.sg/news-events/events/singapore-cyber-conquest-2026/"><img src="assets/cards/win-cyberconquest.svg" width="49%" alt="Singapore Cyber Conquest 2026: Top 8 in the national finals, 3rd in the online qualifiers." /></a>
+<a href="https://cellebrite.com/"><img src="assets/cards/win-cellebrite.svg" width="49%" alt="Cellebrite CTF 2026: 4th of the top 5 individuals worldwide, Investigators track." /></a>
+
+<a href="https://github.com/tommyquak/garudians-sdth-showcase">Defence Tech Hackathon: Public Showcase</a>
+
+<br>
+
+<img src="assets/cards/h-stack.svg" width="100%" alt="Tech stack" />
+
+<img src="assets/cards/stack.svg" width="100%" alt="Languages: Python, Java, Bash, PowerShell. Platforms: Linux, Docker. Radar: ISCE2, MintPy." />

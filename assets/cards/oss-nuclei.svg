@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="150" viewBox="0 0 320 150" role="img" aria-label="NUCLEI · DETECTION TEMPLATES: 2 templates. CVE-2025-21621 (GeoServer XSS) and CVE-2026-3872 (Keycloak). Both merged.">
+<style>.l{font:700 10px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:1.4px}.b{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-1px}.d{font:500 12.5px -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif}.c{font:700 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.6px}</style>
+<rect width="320" height="150" rx="16" fill="#cbb8ff"/>
+<text class="l" x="20" y="34" fill="#111318" opacity=".85">NUCLEI · DETECTION TEMPLATES</text>
+<text class="b" x="19" y="77" font-size="30" fill="#111318">2 templates</text>
+<text class="d" x="20" y="103" fill="#111318" opacity=".88">CVE-2025-21621 (GeoServer XSS) and</text>
+<text class="d" x="20" y="121" fill="#111318" opacity=".88">CVE-2026-3872 (Keycloak). Both merged.</text>
+</svg>

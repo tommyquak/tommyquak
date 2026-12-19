@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="648" height="164" viewBox="0 0 648 164" role="img" aria-label="Tech stack: Languages: Python, Java, Bash, PowerShell; Platforms: Linux, Docker; Radar: ISCE2, MintPy">
+<style>.l{font:700 10px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:1.4px}.b{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-1px}.d{font:500 12.5px -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif}.c{font:700 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.6px}</style>
+<rect width="648" height="164" rx="16" fill="#12151b"/>
+<text class="l" x="20" y="46" fill="#c9d1d9">LANGUAGES</text>
+<rect x="130" y="30" width="68" height="26" rx="13" fill="#3d3dff"/><text class="c" x="164" y="47" text-anchor="middle" fill="#ffffff">Python</text>
+<rect x="205.8" y="30" width="53" height="26" rx="13" fill="#3d3dff"/><text class="c" x="232" y="47" text-anchor="middle" fill="#ffffff">Java</text>
+<rect x="267.0" y="30" width="53" height="26" rx="13" fill="#3d3dff"/><text class="c" x="294" y="47" text-anchor="middle" fill="#ffffff">Bash</text>
+<rect x="328.2" y="30" width="97" height="26" rx="13" fill="#3d3dff"/><text class="c" x="377" y="47" text-anchor="middle" fill="#ffffff">PowerShell</text>
+<text class="l" x="20" y="86" fill="#c9d1d9">PLATFORMS</text>
+<rect x="130" y="70" width="60" height="26" rx="13" fill="#3d3dff"/><text class="c" x="160" y="87" text-anchor="middle" fill="#ffffff">Linux</text>
+<rect x="198.5" y="70" width="68" height="26" rx="13" fill="#3d3dff"/><text class="c" x="232" y="87" text-anchor="middle" fill="#ffffff">Docker</text>
+<text class="l" x="20" y="126" fill="#c9d1d9">RADAR</text>
+<rect x="130" y="110" width="60" height="26" rx="13" fill="#3d3dff"/><text class="c" x="160" y="127" text-anchor="middle" fill="#ffffff">ISCE2</text>
+<rect x="198.5" y="110" width="68" height="26" rx="13" fill="#3d3dff"/><text class="c" x="232" y="127" text-anchor="middle" fill="#ffffff">MintPy</text>
+</svg>
