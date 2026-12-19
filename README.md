@@ -1,12 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img src="assets/header-dark.svg" width="100%" alt="Hi! I'm Tommy. I'm building PeatGuard, contributing to Jenkins, SPDX and ZAP, and playing CTFs." />
-</picture>
+<img src="assets/cards/hero.svg" width="100%" alt="Hi! I'm Tommy. I study Computer Science at NUS. I build PeatGuard and contribute fixes to open-source tools, with some CTFs and pentesting on the side (OSCP+)." />
 
-I study Computer Science at NUS. These days I'm building **PeatGuard** and contributing fixes to **open-source tools**, with some CTFs and pentesting on the side (OSCP+).
+<a href="https://www.linkedin.com/in/tommyquak"><img src="assets/cards/link-linkedin.svg" height="36" alt="LinkedIn" /></a>
 
-[LinkedIn](https://www.linkedin.com/in/tommyquak)
+<br>
 
 <img src="assets/cards/h-peatguard.svg" width="100%" alt="PeatGuard" />
 
@@ -20,7 +16,7 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 
 <a href="https://github.com/jenkinsci/oic-auth-plugin"><img src="assets/cards/oss-jenkins.svg" width="49%" alt="Jenkins OpenID Connect plugin: 2 merged PRs. Restored a missing descriptor (shipped in release 4.737) and fixed the JCasC examples." /></a>
 <a href="https://github.com/spdx"><img src="assets/cards/oss-spdx.svg" width="49%" alt="SPDX Java tools and Maven plugin: 4 merged PRs. Stricter SBOM validation across the model, tools-java and the Maven plugin." /></a>
-<a href="https://github.com/projectdiscovery/nuclei-templates"><img src="assets/cards/oss-nuclei.svg" width="49%" alt="Nuclei detection templates: 2 templates, CVE-2025-21621 (GeoServer XSS) and CVE-2026-3872 (Keycloak), both merged." /></a>
+<a href="https://github.com/projectdiscovery/nuclei-templates"><img src="assets/cards/oss-nuclei.svg" width="49%" alt="Nuclei detection templates: 2 merged templates, CVE-2025-21621 (GeoServer XSS) and CVE-2026-3872 (Keycloak open redirect)." /></a>
 <a href="https://github.com/zaproxy/zap-extensions"><img src="assets/cards/oss-zap.svg" width="49%" alt="ZAP scan rules: 1 merged PR. Fewer Server header false positives. Next up: a Java deserialization rule." /></a>
 <a href="https://github.com/search?q=author%3Atommyquak+is%3Apr+is%3Apublic+-user%3Atommyquak&type=pullrequests"><img src="assets/cards/oss-also.svg" width="100%" alt="Also contributing to Apache HugeGraph and pwntools. All pull requests." /></a>
 
