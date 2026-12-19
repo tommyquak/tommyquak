@@ -22,8 +22,7 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 <a href="https://github.com/spdx"><img src="assets/cards/oss-spdx.svg" width="49%" alt="SPDX Java tools and Maven plugin: 4 merged PRs. Stricter SBOM validation across the model, tools-java and the Maven plugin." /></a>
 <a href="https://github.com/projectdiscovery/nuclei-templates"><img src="assets/cards/oss-nuclei.svg" width="49%" alt="Nuclei detection templates: 2 templates, CVE-2025-21621 (GeoServer XSS) and CVE-2026-3872 (Keycloak), both merged." /></a>
 <a href="https://github.com/zaproxy/zap-extensions"><img src="assets/cards/oss-zap.svg" width="49%" alt="ZAP scan rules: 1 merged PR. Fewer Server header false positives. Next up: a Java deserialization rule." /></a>
-
-Also contributing to <b>Apache HugeGraph</b> and <b>pwntools</b> · <a href="https://github.com/search?q=author%3Atommyquak+is%3Apr+is%3Apublic+-user%3Atommyquak&type=pullrequests">All pull requests →</a>
+<a href="https://github.com/search?q=author%3Atommyquak+is%3Apr+is%3Apublic+-user%3Atommyquak&type=pullrequests"><img src="assets/cards/oss-also.svg" width="100%" alt="Also contributing to Apache HugeGraph and pwntools. All pull requests." /></a>
 
 <br>
 
