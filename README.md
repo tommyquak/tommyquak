@@ -60,7 +60,7 @@ Also contributing to <b>Apache HugeGraph</b> and <b>pwntools</b> · <a href="htt
 <tr><td><img src="assets/icons/star.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://sustainability.stanford.edu/global-sustainability-challenge">Stanford EcoGlobal accelerator (2026 Cohort)</a></td><td><b>Inducted</b>, pitched to investors at Stanford University (PeatGuard)</td></tr>
 <tr><td><img src="assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://luma.com/9jwh2595">Hult Prize Singapore Finals 2026</a></td><td><b>2nd place</b> (PeatGuard)</td></tr>
 <tr><td><img src="assets/icons/shield-check.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://www.csa.gov.sg/news-events/events/singapore-cyber-conquest-2026/">Singapore Cyber Conquest 2026</a></td><td><b>Top 8</b> in the national finals, <b>3rd</b> in online qualifiers</td></tr>
-<tr><td><img src="assets/icons/shield-check.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://cellebrite.com/">Cellebrite CTF 2026</a></td><td><b>4th</b> of the top 5 individuals worldwide, Investigators track</td></tr>
+<tr><td><img src="assets/icons/shield-check.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; <a href="https://www.facebook.com/cellebritedigitalintelligence/posts/the-scores-are-tallied-and-were-proud-to-share-the-top-teams-and-individuals-of/1675052051304377/">Cellebrite CTF 2026</a></td><td><b>4th</b> of the top 5 individuals worldwide, Investigators track</td></tr>
 </table>
 
 ### <img src="assets/icons/tools.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Tech Stack
