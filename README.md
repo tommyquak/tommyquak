@@ -34,10 +34,10 @@
 <img src="assets/cards/h-achievements.svg" width="100%" alt="Achievements" />
 
 <a href="https://www.pdma.org/page/student-innovation-challenge"><img src="assets/cards/win-pdma.svg" width="100%" alt="PDMA Global Student Innovation Challenge 2026: 2nd of 44 teams at the global finals in Atlanta, USA (PeatGuard)." /></a>
-<a href="https://www.spaceappschallenge.org/"><img src="assets/cards/win-spaceapps.svg" width="100%" alt="NASA International Space Apps Challenge 2026: Global Nominee (Dry Season Waltz)." /></a>
+<a href="https://luma.com/9jwh2595"><img src="assets/cards/win-hult.svg" width="100%" alt="Hult Prize Singapore Finals 2026: 2nd place (PeatGuard)." /></a>
 <a href="https://sustainability.stanford.edu/global-sustainability-challenge"><img src="assets/cards/win-stanford.svg" width="100%" alt="Stanford EcoGlobal accelerator, 2026 cohort: inducted, pitched to investors at Stanford University (PeatGuard)." /></a>
+<a href="https://www.spaceappschallenge.org/"><img src="assets/cards/win-spaceapps.svg" width="100%" alt="NASA International Space Apps Challenge 2026: Global Nominee (Dry Season Waltz)." /></a>
 <a href="https://cde.nus.edu.sg/event-detail/singapore-defense-tech-hackathon/"><img src="assets/cards/win-sdth.svg" width="100%" alt="Singapore Defence Tech Hackathon 2026: 2nd place, LOTR track. Led a five-person team on a counter-drone C2 simulation." /></a>
-<a href="https://luma.com/9jwh2595"><img src="assets/cards/win-hult.svg" width="100%" alt="Hult Prize Singapore Finals 2026: 1st Runner-Up (PeatGuard)." /></a>
 <a href="https://www.csa.gov.sg/news-events/events/singapore-cyber-conquest-2026/"><img src="assets/cards/win-cyberconquest.svg" width="100%" alt="Singapore Cyber Conquest 2026: Top 8 in the national finals, 3rd in the online qualifiers." /></a>
 <a href="https://cellebrite.com/"><img src="assets/cards/win-cellebrite.svg" width="100%" alt="Cellebrite CTF 2026: 4th of the top 5 individuals worldwide, Investigators track." /></a>
 
