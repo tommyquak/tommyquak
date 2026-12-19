@@ -8,6 +8,10 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 
 [LinkedIn](https://www.linkedin.com/in/tommyquak)
 
+### <img src="assets/icons/graph.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; 2026 on GitHub
+
+<img src="assets/stats.svg" width="100%" alt="2,433 contributions in 2026 on 89 active days. Longest streak: 12 days. Best month: September, with 912. Best day: Saturday. 51 stars across 9 public repos. Top language: Python." />
+
 ### <img src="assets/icons/globe.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; PeatGuard
 
 <table>
