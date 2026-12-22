@@ -31,7 +31,7 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 </tr>
 <tr>
 <td nowrap><img src="https://cdn.simpleicons.org/spdx/4493f8" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/spdx">SPDX</a></b><br><sub>Java libraries, tools-java and Maven plugin</sub></td>
-<td><b>8 merged PRs</b>, mostly tightening SPDX validation: <b>absolute</b> document namespaces, document SPDX IDs in <b>JSON, YAML and XML</b>, <code>.ttl</code> support, and <b>valid SPDX 3</b> creation info from the Maven plugin. The plugin also <b>fails the build on an invalid SBOM</b> and keeps dependencies that sit under an excluded scope.</td>
+<td><b>9 merged PRs</b>, mostly tightening SPDX validation: <b>absolute</b> document namespaces, document SPDX IDs in <b>JSON, YAML and XML</b>, <code>.ttl</code> support, and <b>valid SPDX 3</b> creation info from the Maven plugin. The plugin also <b>fails the build on an invalid SBOM</b> and keeps dependencies that sit under an excluded scope.</td>
 </tr>
 <tr>
 <td nowrap><img src="assets/icons/shield-check.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/projectdiscovery/nuclei-templates">Nuclei</a></b><br><sub>Detection templates</sub></td>
@@ -47,7 +47,7 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 </tr>
 </table>
 
-PRs in review at <b>Apache</b> (Maven Surefire, RAT), <b>TestNG</b>, <b>GeoTools</b>, <b>CycloneDX</b>, <b>Eclipse Otterdog</b>, <b>Artemis</b> and <b>pwntools</b> · <a href="https://github.com/search?q=author%3Atommyquak+is%3Apr+is%3Apublic+-user%3Atommyquak&type=pullrequests">All pull requests →</a>
+Also contributing to other open-source projects · <a href="https://github.com/search?q=author%3Atommyquak+is%3Apr+is%3Apublic+-user%3Atommyquak&type=pullrequests">All pull requests →</a>
 
 ### <img src="assets/icons/rocket.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Also building
 
