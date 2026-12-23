@@ -27,7 +27,7 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 <tr><th align="left">Project</th><th align="left">Highlight</th></tr>
 <tr>
 <td nowrap><img src="https://cdn.simpleicons.org/jenkins/4493f8" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/jenkinsci/oic-auth-plugin">Jenkins</a></b><br><sub>OpenID Connect plugin and plugin modernizer</sub></td>
-<td><b>6 merged PRs</b>: restored the <code>AvatarProperty</code> descriptor that went missing after OIDC login (<b>shipped in release 4.737</b>), fixed an empty clock skew default and the Google and GitLab JCasC examples that configuration-as-code rejected (<b>4.741</b>), and fixed two recipes in the plugin modernizer.</td>
+<td><b>8 merged PRs</b>: restored the <code>AvatarProperty</code> descriptor that went missing after OIDC login (<b>shipped in release 4.737</b>), fixed an empty clock skew default (<b>4.741</b>), made configuration-as-code load unquoted YAML dates instead of failing (<b>2165</b>), and fixed two recipes in the plugin modernizer.</td>
 </tr>
 <tr>
 <td nowrap><img src="https://cdn.simpleicons.org/spdx/4493f8" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/spdx">SPDX</a></b><br><sub>Java libraries, tools-java and Maven plugin</sub></td>
@@ -35,7 +35,7 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 </tr>
 <tr>
 <td nowrap><img src="assets/icons/shield-check.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/projectdiscovery/nuclei-templates">Nuclei</a></b><br><sub>Detection templates</sub></td>
-<td><b>5 detection templates</b>: two GeoServer SSRFs (<b>CVE-2026-120701</b> and <b>CVE-2026-120706</b>), a reflected XSS in GeoServer's WMS GetFeatureInfo (<b>CVE-2025-21621</b>), a Keycloak redirect URI validation bypass (<b>CVE-2026-3872</b>) and unauthenticated flow enumeration in Kestra (<b>CVE-2026-123349</b>). <b>All merged into the official template library.</b></td>
+<td><b>6 detection templates</b>: two GeoServer SSRFs (<b>CVE-2026-120701</b> and <b>CVE-2026-120706</b>), a reflected XSS in GeoServer's WMS GetFeatureInfo (<b>CVE-2025-21621</b>), a Keycloak redirect URI validation bypass (<b>CVE-2026-3872</b>), unauthenticated flow enumeration in Kestra (<b>CVE-2026-123349</b>) and missing authentication in Lucee's <code>Admin.cfc</code> (<b>CVE-2026-157914</b>). <b>All merged into the official template library.</b></td>
 </tr>
 <tr>
 <td nowrap><img src="https://cdn.simpleicons.org/zap/4493f8" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/zaproxy/zap-extensions">ZAP</a></b><br><sub>Zed Attack Proxy scan rules</sub></td>
