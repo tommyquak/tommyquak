@@ -27,11 +27,11 @@ I study Computer Science at NUS. These days I'm building **PeatGuard** and contr
 <tr><th align="left">Project</th><th align="left">Highlight</th></tr>
 <tr>
 <td nowrap><img src="https://cdn.simpleicons.org/jenkins/4493f8" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/jenkinsci/oic-auth-plugin">Jenkins</a></b><br><sub>OpenID Connect plugin and plugin modernizer</sub></td>
-<td><b>8 merged PRs</b>: restored the <code>AvatarProperty</code> descriptor that went missing after OIDC login (<b>shipped in release 4.737</b>), fixed an empty clock skew default (<b>4.741</b>), made configuration-as-code load unquoted YAML dates instead of failing (<b>2165</b>), and fixed two recipes in the plugin modernizer.</td>
+<td><b>10 merged PRs</b>: restored the <code>AvatarProperty</code> descriptor that went missing after OIDC login (<b>shipped in release 4.737</b>), fixed an empty clock skew default (<b>4.741</b>), made configuration-as-code load unquoted YAML dates instead of failing (<b>2165</b>), and fixed two recipes in the plugin modernizer.</td>
 </tr>
 <tr>
 <td nowrap><img src="https://cdn.simpleicons.org/spdx/4493f8" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/spdx">SPDX</a></b><br><sub>Java libraries, tools-java and Maven plugin</sub></td>
-<td><b>9 merged PRs</b>, mostly tightening SPDX validation: <b>absolute</b> document namespaces, document SPDX IDs in <b>JSON, YAML and XML</b>, <code>.ttl</code> support, and <b>valid SPDX 3</b> creation info from the Maven plugin. The plugin also <b>fails the build on an invalid SBOM</b> and keeps dependencies that sit under an excluded scope.</td>
+<td><b>10 merged PRs</b>, mostly tightening SPDX validation: <b>absolute</b> document namespaces, document SPDX IDs in <b>JSON, YAML and XML</b>, <code>.ttl</code> support, and <b>valid SPDX 3</b> creation info from the Maven plugin. The plugin also <b>fails the build on an invalid SBOM</b> and keeps dependencies that sit under an excluded scope.</td>
 </tr>
 <tr>
 <td nowrap><img src="assets/icons/shield-check.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; <b><a href="https://github.com/projectdiscovery/nuclei-templates">Nuclei</a></b><br><sub>Detection templates</sub></td>
